@@ -13,3 +13,6 @@ export CROSS_COMPILE=aarch64-linux-gnu-
 export ARCH=arm64
 make
 ```
+
+
+Possible other config: https://github.com/Icenowy/linux/blob/h6-init/arch/arm64/configs/defconfig
