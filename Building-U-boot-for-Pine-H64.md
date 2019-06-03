@@ -1,0 +1,19 @@
+To build this for the target platform the aarch64-linux-gnu-* tools are needed as well as the u-boot source code
+
+Clone the u-boot repo and enter the u-boot directory
+
+```
+git clone https://github.com/u-boot/u-boot
+cd u-boot
+```
+
+Then to build for the Pine H64 card run
+
+```sh
+export CROSS_COMPILE=aarch64-linux-gnu-
+export ARCH=aarch64
+make pine_h64_defconfig
+make
+```
+
+u-boot-sunxi-with-spl.bin
