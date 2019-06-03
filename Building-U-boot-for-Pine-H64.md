@@ -16,4 +16,5 @@ make pine_h64_defconfig
 make
 ```
 
-u-boot-sunxi-with-spl.bin
+
+This should result in the binary `u-boot-sunxi-with-spl.bin`
