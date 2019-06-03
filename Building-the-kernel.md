@@ -6,4 +6,10 @@ Apply patch (?)
 
 Copy config (armbian config?) to .config in root of the kernel folder
 
-run `make`
+To build the kernel run
+
+```sh
+export CROSS_COMPILE=aarch64-linux-gnu-
+export ARCH=aarch64
+make
+```
