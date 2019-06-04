@@ -3,7 +3,7 @@ To build this for the target platform the aarch64-linux-gnu-* tools are needed a
 Clone the arm-trusted-firmware and build it
 
 ```
-git clone http://github.com/ARM-software/arm-trusted-firmware
+git clone https://github.com/ARM-software/arm-trusted-firmware
 cd arm-trusted-firmware
 make CROSS_COMPILE=aarch64-linux-gnu- PLAT=sun50i_h6 DEBUG=1 all
 cd ..
